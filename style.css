@@ -1,0 +1,39 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(to right, #f7e7ce, #d7b899);
+    text-align: center;
+}
+
+.header {
+    padding: 30px;
+   
+}
+
+.logo {
+    width: 800px;
+    height:400px;
+    margin-bottom: 10px;
+}
+
+.box {
+    width: 60%;
+    background: #fff2db;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 15px;
+}
+
+h1 {
+    color: #8b4513;
+}
+
+h2 {
+    color: #cc6600;
+}
+
+footer {
+    margin-top: 30px;
+    padding: 15px;
+    background: #ffe9c8;
+}
